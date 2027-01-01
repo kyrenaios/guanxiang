@@ -1,0 +1,767 @@
+[
+ {
+  "name": "小敘",
+  "contents": "Calls and chats",
+  "drawable": "cat_xiaoxu",
+  "icons": [
+   {
+    "app": "WeChat",
+    "object": "茶壺 teapot",
+    "text": "Talk flows best over a shared pot of tea.",
+    "drawable": "app_wechat"
+   },
+   {
+    "app": "WhatsApp",
+    "object": "海螺 conch",
+    "text": "A conch horn, blown to call across a distance.",
+    "drawable": "app_whatsapp"
+   },
+   {
+    "app": "Signal",
+    "object": "蠟丸 wax pellet",
+    "text": "Secret letters were sealed inside balls of wax (蠟丸書). The broken ring echoes the Signal logo.",
+    "drawable": "app_signal"
+   },
+   {
+    "app": "LINE",
+    "object": "釣竿 fishing rod",
+    "text": "A single line cast on the water: 獨釣寒江雪 (柳宗元).",
+    "drawable": "app_line"
+   },
+   {
+    "app": "Element",
+    "object": "連環 linked rings",
+    "text": "Interlocking rings, like the 九連環 puzzle: separate servers joined together.",
+    "drawable": "app_element"
+   },
+   {
+    "app": "Discord",
+    "object": "儺面 nuo mask",
+    "text": "The mask of the nuo exorcism dances, worn by a noisy crowd.",
+    "drawable": "app_discord"
+   },
+   {
+    "app": "Google Messages",
+    "object": "紅葉題詩 poem on a leaf",
+    "text": "A Tang palace lady wrote a poem on a red leaf and let the moat carry it out to a stranger.",
+    "drawable": "app_google_messages"
+   },
+   {
+    "app": "Phone",
+    "object": "編鐘 bronze bell",
+    "text": "Struck at the marked spot, it sounds far beyond the hall.",
+    "drawable": "app_phone"
+   },
+   {
+    "app": "Contacts",
+    "object": "幞頭 scholar in official cap",
+    "text": "An acquaintance in the winged black cap of the Song court.",
+    "drawable": "app_contacts"
+   },
+   {
+    "app": "Google Meet",
+    "object": "共月 shared moon",
+    "text": "千里共嬋娟: a thousand miles apart, under the same moon (蘇軾).",
+    "drawable": "app_google_meet"
+   }
+  ]
+ },
+ {
+  "name": "尺素",
+  "contents": "Mail",
+  "drawable": "cat_chisu",
+  "icons": [
+   {
+    "app": "Gmail",
+    "object": "鴻雁傳書 letter goose",
+    "text": "Su Wu’s letter was said to have reached the Han emperor tied to a wild goose.",
+    "drawable": "app_gmail"
+   },
+   {
+    "app": "Proton Mail",
+    "object": "鯉魚 letter carp",
+    "text": "客從遠方來，遺我雙鯉魚: inside the carp was a letter on silk. Private until opened.",
+    "drawable": "app_proton_mail"
+   },
+   {
+    "app": "Fastmail",
+    "object": "羽書 feathered dispatch",
+    "text": "Urgent military letters had a feather attached, meaning “fly”.",
+    "drawable": "app_fastmail"
+   }
+  ]
+ },
+ {
+  "name": "日行",
+  "contents": "Every day, home and health",
+  "drawable": "cat_rixing",
+  "icons": [
+   {
+    "app": "Clock",
+    "object": "日晷 sundial",
+    "text": "The gnomon’s shadow tells the hour.",
+    "drawable": "app_clock"
+   },
+   {
+    "app": "Calendar",
+    "object": "日月 sun and moon",
+    "text": "日月其除: days and months slip by (詩經).",
+    "drawable": "app_calendar"
+   },
+   {
+    "app": "Weather",
+    "object": "祥雲 cloud and sun",
+    "text": "The curling cloud of palace carvings, with the sun behind it.",
+    "drawable": "app_weather"
+   },
+   {
+    "app": "Google Home",
+    "object": "屋宇 tiled house",
+    "text": "A hall with upturned eaves and a red door.",
+    "drawable": "app_google_home"
+   },
+   {
+    "app": "Thermometer",
+    "object": "炭爐 brazier",
+    "text": "A three-legged brazier, for telling hot from cold.",
+    "drawable": "app_thermometer"
+   },
+   {
+    "app": "Digital Wellbeing",
+    "object": "坐忘 sitting in oblivion",
+    "text": "坐忘, Zhuangzi’s “sitting and forgetting”. Put the phone down.",
+    "drawable": "app_digital_wellbeing"
+   },
+   {
+    "app": "Emergency alerts",
+    "object": "雲板 cloud gong",
+    "text": "The cloud-shaped iron plate struck to rouse a whole household.",
+    "drawable": "app_emergency_alerts"
+   }
+  ]
+ },
+ {
+  "name": "行役",
+  "contents": "Travel",
+  "drawable": "cat_xingyi",
+  "icons": [
+   {
+    "app": "Google Maps",
+    "object": "渾儀 armillary sphere",
+    "text": "The rings by which Han astronomers fixed every position in the heavens.",
+    "drawable": "app_google_maps"
+   },
+   {
+    "app": "Compass",
+    "object": "司南 south-pointer",
+    "text": "The lodestone spoon on its plate, whose handle points south.",
+    "drawable": "app_compass"
+   },
+   {
+    "app": "Uber",
+    "object": "轎 sedan chair",
+    "text": "Hail it, sit down and be carried.",
+    "drawable": "app_uber"
+   },
+   {
+    "app": "Airbnb",
+    "object": "草廬 thatched hut",
+    "text": "A hut among people, yet quiet: 結廬在人境 (陶淵明).",
+    "drawable": "app_airbnb"
+   },
+   {
+    "app": "Android Auto",
+    "object": "指南車 south-pointing chariot",
+    "text": "Geared so that the figure on top kept pointing south however the chariot turned.",
+    "drawable": "app_android_auto"
+   }
+  ]
+ },
+ {
+  "name": "扃鐍",
+  "contents": "Locks and safety",
+  "drawable": "cat_jiongjue",
+  "icons": [
+   {
+    "app": "Personal Safety",
+    "object": "盾 shield",
+    "text": "The notched Warring States shield.",
+    "drawable": "app_personal_safety"
+   },
+   {
+    "app": "Find Hub",
+    "object": "燈籠 lantern",
+    "text": "眾裡尋他千百度: the lost one is found where the lanterns are dim (辛棄疾).",
+    "drawable": "app_find_hub"
+   },
+   {
+    "app": "FreeOTP+",
+    "object": "符契 split tally",
+    "text": "Two halves of a tally must match before the order is obeyed: the second factor.",
+    "drawable": "app_freeotp"
+   },
+   {
+    "app": "OpenKeychain",
+    "object": "鑰匙 key",
+    "text": "The long flat key of a Chinese box lock, on its ring.",
+    "drawable": "app_openkeychain"
+   },
+   {
+    "app": "GPM",
+    "object": "廣鎖 bar padlock",
+    "text": "The broad bronze padlock of chests and gates.",
+    "drawable": "app_gpm"
+   }
+  ]
+ },
+ {
+  "name": "案牘",
+  "contents": "Documents and files",
+  "drawable": "cat_andu",
+  "icons": [
+   {
+    "app": "Google Docs",
+    "object": "手卷 handscroll",
+    "text": "Unrolled as you write, rolled up when done.",
+    "drawable": "app_google_docs"
+   },
+   {
+    "app": "Google Sheets",
+    "object": "井田 well-field",
+    "text": "Zhou land laid out as nine squares, the centre one farmed in common.",
+    "drawable": "app_google_sheets"
+   },
+   {
+    "app": "Google Drive",
+    "object": "笈 book pack",
+    "text": "負笈: a student’s books, carried on the back wherever they study.",
+    "drawable": "app_google_drive"
+   },
+   {
+    "app": "Google Keep",
+    "object": "竹簡 bamboo slips",
+    "text": "Notes on slips of bamboo, tied with cord.",
+    "drawable": "app_google_keep"
+   },
+   {
+    "app": "Notepad",
+    "object": "硯墨 inkstone",
+    "text": "Ink stick and stone, ready for a plain note.",
+    "drawable": "app_notepad"
+   },
+   {
+    "app": "Google Files",
+    "object": "藥櫃 drawer cabinet",
+    "text": "The apothecary’s wall of drawers, each thing in its place.",
+    "drawable": "app_google_files"
+   },
+   {
+    "app": "Material Files",
+    "object": "書函 cased volumes",
+    "text": "Stacked volumes lying flat in their case, title tags out.",
+    "drawable": "app_material_files"
+   },
+   {
+    "app": "ZArchiver",
+    "object": "包袱 tied bundle",
+    "text": "Everything wrapped in one cloth and knotted.",
+    "drawable": "app_zarchiver"
+   },
+   {
+    "app": "Tresorit",
+    "object": "金匱 golden casket",
+    "text": "石室金匱: the stone room and metal chest that held the state archives.",
+    "drawable": "app_tresorit"
+   },
+   {
+    "app": "System files",
+    "object": "書簏 book hamper",
+    "text": "A woven hamper for loose books and papers.",
+    "drawable": "app_system_files"
+   }
+  ]
+ },
+ {
+  "name": "泉布",
+  "contents": "Money",
+  "drawable": "cat_quanbu",
+  "icons": [
+   {
+    "app": "PayPal",
+    "object": "飛錢 flying money",
+    "text": "Tang merchants’ remittance drafts were called “flying money”.",
+    "drawable": "app_paypal"
+   },
+   {
+    "app": "Google Wallet",
+    "object": "腰牌 waist pass",
+    "text": "The pass officials wore at the belt and showed at the palace gate.",
+    "drawable": "app_google_wallet"
+   }
+  ]
+ },
+ {
+  "name": "絡繹",
+  "contents": "Web and social",
+  "drawable": "cat_luoyi",
+  "icons": [
+   {
+    "app": "Chrome",
+    "object": "漆盤 lacquer dish",
+    "text": "Three swirls on a Han lacquer dish, turning like the Chrome wheel.",
+    "drawable": "app_chrome"
+   },
+   {
+    "app": "Firefox",
+    "object": "靈狐 spirit fox",
+    "text": "The fox of Qingqiu in the 山海經, with a flame on its brow.",
+    "drawable": "app_firefox"
+   },
+   {
+    "app": "Google",
+    "object": "燃犀 burning rhino horn",
+    "text": "Wen Jiao lit a rhinoceros horn to see what hid beneath the water.",
+    "drawable": "app_google"
+   },
+   {
+    "app": "Google News",
+    "object": "鑼 crier’s gong",
+    "text": "The town crier’s gong, sounded before the news.",
+    "drawable": "app_google_news"
+   },
+   {
+    "app": "Instagram",
+    "object": "漏窗 garden window",
+    "text": "A lattice window frames each passer-by’s view of the garden.",
+    "drawable": "app_instagram"
+   },
+   {
+    "app": "Threads",
+    "object": "絲 silk thread",
+    "text": "A coil of silk drawn from the cocoon, curling like the @ in the logo.",
+    "drawable": "app_threads"
+   },
+   {
+    "app": "小紅書",
+    "object": "朱冊 red booklet",
+    "text": "Exactly what the name says: a little red book.",
+    "drawable": "app_xiaohongshu"
+   },
+   {
+    "app": "知乎",
+    "object": "麈尾 debater’s whisk",
+    "text": "Wei–Jin wits held a whisk during 清談, the “pure conversation” debates.",
+    "drawable": "app_zhihu"
+   }
+  ]
+ },
+ {
+  "name": "市廛",
+  "contents": "Shops",
+  "drawable": "cat_shichan",
+  "icons": [
+   {
+    "app": "Google Play",
+    "object": "幌子 shop pennant",
+    "text": "The triangular flag outside a tavern or shop; also a play button.",
+    "drawable": "app_google_play"
+   },
+   {
+    "app": "F-Droid",
+    "object": "偃師木人 automaton",
+    "text": "In the 列子, Yan Shi built a singing figure and opened it up to show the king how it worked.",
+    "drawable": "app_f_droid"
+   },
+   {
+    "app": "Etsy",
+    "object": "織梭 weaver’s shuttle",
+    "text": "The handweaver’s shuttle, trailing its thread.",
+    "drawable": "app_etsy"
+   },
+   {
+    "app": "淘寶",
+    "object": "元寶 ingot",
+    "text": "The boat-shaped silver ingot: treasure, as in the name.",
+    "drawable": "app_taobao"
+   }
+  ]
+ },
+ {
+  "name": "照影",
+  "contents": "Photos",
+  "drawable": "cat_zhaoying",
+  "icons": [
+   {
+    "app": "Camera",
+    "object": "銅鏡 bronze mirror",
+    "text": "The polished face catches the likeness; this is its patterned back, with a tassel.",
+    "drawable": "app_camera"
+   },
+   {
+    "app": "Google Photos",
+    "object": "山水 hanging landscape",
+    "text": "Mountains and sun on a hanging scroll.",
+    "drawable": "app_google_photos"
+   },
+   {
+    "app": "Fossify Gallery",
+    "object": "屏風 folding screen",
+    "text": "Painted panels standing side by side.",
+    "drawable": "app_fossify_gallery"
+   },
+   {
+    "app": "Snapseed",
+    "object": "墨竹 ink bamboo",
+    "text": "Bamboo leaves in a few deft strokes: a picture finished by retouching.",
+    "drawable": "app_snapseed"
+   },
+   {
+    "app": "Pixel Screenshots",
+    "object": "印章 seal stamp",
+    "text": "Pressed once, it keeps an exact impression.",
+    "drawable": "app_pixel_screenshots"
+   },
+   {
+    "app": "Pixel Studio",
+    "object": "神筆 magic brush",
+    "text": "Ma Liang’s brush: whatever it painted became real.",
+    "drawable": "app_pixel_studio"
+   }
+  ]
+ },
+ {
+  "name": "雜俎",
+  "contents": "Miscellany",
+  "drawable": "cat_zazu",
+  "icons": [
+   {
+    "app": "Pixel Tips",
+    "object": "錦囊 brocade pouch",
+    "text": "錦囊妙計: Zhuge Liang’s sealed pouches of advice, opened when needed.",
+    "drawable": "app_pixel_tips"
+   },
+   {
+    "app": "Wear companion",
+    "object": "玉鐲 bracelet",
+    "text": "A jade bangle for the wrist.",
+    "drawable": "app_wear_companion"
+   },
+   {
+    "app": "Nova Launcher",
+    "object": "客星 guest star",
+    "text": "Chinese astronomers called a nova a “guest star”.",
+    "drawable": "app_nova_launcher"
+   },
+   {
+    "app": "Nova Prime",
+    "object": "紫微 pole star",
+    "text": "The emperor’s star, around which the Dipper turns.",
+    "drawable": "app_nova_prime"
+   },
+   {
+    "app": "時憲書",
+    "object": "七巧板 tangram",
+    "text": "Seven pieces that become any picture.",
+    "drawable": "app_shixianshu"
+   },
+   {
+    "app": "時憲書 (spare)",
+    "object": "榫卯 joinery",
+    "text": "Mortise and tenon: parts that lock without a nail.",
+    "drawable": "app_shixianshu_spare"
+   },
+   {
+    "app": "觀象",
+    "object": "象 elephant",
+    "text": "象 is both “elephant” and “image”: 設卦觀象, the sages set out figures and read the images (易·繫辭).",
+    "drawable": "app_guanxiang"
+   },
+   {
+    "app": "Cross-device services",
+    "object": "鵲橋 magpie bridge",
+    "text": "Magpies make a bridge so that the two parted stars can meet.",
+    "drawable": "app_cross_device_services"
+   },
+   {
+    "app": "AICore",
+    "object": "渾沌 Hundun",
+    "text": "Zhuangzi’s faceless Chaos, whose friends drilled him a new opening each day.",
+    "drawable": "app_aicore"
+   }
+  ]
+ },
+ {
+  "name": "資具",
+  "contents": "Tools",
+  "drawable": "cat_ziju",
+  "icons": [
+   {
+    "app": "Settings",
+    "object": "規矩 compass and square",
+    "text": "The tools Fuxi and Nüwa hold. Together the words mean “rules”.",
+    "drawable": "app_settings"
+   },
+   {
+    "app": "Calculator",
+    "object": "算盤 abacus",
+    "text": "The merchant’s beads.",
+    "drawable": "app_calculator"
+   },
+   {
+    "app": "Binary Eye",
+    "object": "重瞳 double pupil",
+    "text": "Cangjie, who read bird tracks and invented writing, was given extra eyes by legend.",
+    "drawable": "app_binary_eye"
+   },
+   {
+    "app": "WiFi Analyzer",
+    "object": "相風烏 wind crow",
+    "text": "A crow on a pole, turning to show the unseen currents of the air.",
+    "drawable": "app_wifi_analyzer"
+   },
+   {
+    "app": "Recorder",
+    "object": "鸚鵡 parrot",
+    "text": "It repeats what it hears: 鸚鵡前頭不敢言 (朱慶餘).",
+    "drawable": "app_recorder"
+   },
+   {
+    "app": "Google Translate",
+    "object": "駱駝 Silk Road camel",
+    "text": "Interpreters travelled with the caravans.",
+    "drawable": "app_google_translate"
+   },
+   {
+    "app": "Metronome",
+    "object": "木魚 wooden fish",
+    "text": "Tapped evenly to keep the chant in time.",
+    "drawable": "app_metronome"
+   },
+   {
+    "app": "apTuner",
+    "object": "律管 pitch pipes",
+    "text": "Twelve bamboo pipes fixed the notes of the scale.",
+    "drawable": "app_aptuner"
+   },
+   {
+    "app": "SIM Toolkit",
+    "object": "魚符 fish tally",
+    "text": "Tang officials carried half a bronze fish to prove who they were.",
+    "drawable": "app_sim_toolkit"
+   },
+   {
+    "app": "Linux Terminal",
+    "object": "令箭 command arrow",
+    "text": "Whoever held the general’s arrow could give orders in his name.",
+    "drawable": "app_linux_terminal"
+   },
+   {
+    "app": "Sound Amplifier",
+    "object": "地聽 listening jar",
+    "text": "Mohist defenders buried jars and listened at them for tunnels being dug.",
+    "drawable": "app_sound_amplifier"
+   },
+   {
+    "app": "Voice Access",
+    "object": "叱石成羊 stones into sheep",
+    "text": "Huang Chuping called out, and the white stones got up as sheep.",
+    "drawable": "app_voice_access"
+   },
+   {
+    "app": "Pixel diagnostics",
+    "object": "杵臼 mortar and pestle",
+    "text": "The apothecary’s mortar: find the ailment, then mix the cure.",
+    "drawable": "app_pixel_diagnostics"
+   },
+   {
+    "app": "Live Transcribe",
+    "object": "笏 court tablet",
+    "text": "Ministers jotted the emperor’s words on the tablet they held before them.",
+    "drawable": "app_live_transcribe"
+   },
+   {
+    "app": "Sound Notifications",
+    "object": "檐鈴 eaves bell",
+    "text": "The bell under a temple roof, rung by the wind to say something stirs.",
+    "drawable": "app_sound_notifications"
+   },
+   {
+    "app": "Gboard",
+    "object": "轉輪排字盤 type wheel",
+    "text": "Wang Zhen’s revolving table, which brought each piece of type to the printer’s hand.",
+    "drawable": "app_gboard"
+   },
+   {
+    "app": "Google services",
+    "object": "輻轂 spokes and hub",
+    "text": "三十輻共一轂: thirty spokes meet in one hub (老子).",
+    "drawable": "app_google_services"
+   }
+  ]
+ },
+ {
+  "name": "聲色",
+  "contents": "Sound and video",
+  "drawable": "cat_shengse",
+  "icons": [
+   {
+    "app": "YouTube Music",
+    "object": "琵琶 pipa",
+    "text": "大珠小珠落玉盤: pearls dropping on a jade plate (白居易).",
+    "drawable": "app_youtube_music"
+   },
+   {
+    "app": "Spotify",
+    "object": "鼓 drum",
+    "text": "The round face of a drum, its sound spreading in Spotify’s three arcs.",
+    "drawable": "app_spotify"
+   },
+   {
+    "app": "Now Playing",
+    "object": "古琴 qin",
+    "text": "Zhong Ziqi knew what Bo Ya was playing the moment he heard it: 知音.",
+    "drawable": "app_now_playing"
+   },
+   {
+    "app": "YouTube",
+    "object": "走馬燈 revolving lantern",
+    "text": "Painted figures chase each other round a turning lantern: early moving pictures.",
+    "drawable": "app_youtube"
+   },
+   {
+    "app": "VLC",
+    "object": "斗笠 bamboo hat",
+    "text": "The traveller’s cone-shaped hat, standing in for the traffic cone.",
+    "drawable": "app_vlc"
+   },
+   {
+    "app": "Google TV",
+    "object": "戲臺 opera stage",
+    "text": "The roofed stage of a temple fair.",
+    "drawable": "app_google_tv"
+   },
+   {
+    "app": "Jalra",
+    "object": "碰鈴 hand cymbals",
+    "text": "A pair of small cymbals on a cord.",
+    "drawable": "app_jalra"
+   },
+   {
+    "app": "Sleep sounds",
+    "object": "聽雨 rain on lotus",
+    "text": "留得枯荷聽雨聲: keep the withered lotus to hear the rain (李商隱).",
+    "drawable": "app_sleep_sounds"
+   },
+   {
+    "app": "Metiq",
+    "object": "飛瀑 waterfall",
+    "text": "疑是銀河落九天 (李白): nature’s own white noise.",
+    "drawable": "app_metiq"
+   },
+   {
+    "app": "PipePipe",
+    "object": "竹笛 bamboo flute",
+    "text": "A pipe, in bamboo.",
+    "drawable": "app_pipepipe"
+   }
+  ]
+ },
+ {
+  "name": "讀書",
+  "contents": "Books and dictionaries",
+  "drawable": "cat_dushu",
+  "icons": [
+   {
+    "app": "漢字音典",
+    "object": "韻書 rhyme book",
+    "text": "A thread-bound rhyme dictionary, descendant of the 切韻, for looking up how a character was read.",
+    "drawable": "app_hanzi_yindian"
+   },
+   {
+    "app": "書法字典",
+    "object": "筆架山 brush rest",
+    "text": "A brush lying across a mountain-shaped rest.",
+    "drawable": "app_shufa_zidian"
+   },
+   {
+    "app": "Takoboto",
+    "object": "扶桑 eastern sunrise",
+    "text": "Fusang, where the sun rises over the eastern sea; an old name for Japan.",
+    "drawable": "app_takoboto"
+   },
+   {
+    "app": "Monier-Williams",
+    "object": "貝葉 palm-leaf book",
+    "text": "Sanskrit sutras reached China on strips of palm leaf strung on a cord.",
+    "drawable": "app_monier_williams"
+   },
+   {
+    "app": "Monier transliteration",
+    "object": "菩提葉 bodhi leaf",
+    "text": "The long-tipped leaf of the tree the Buddha sat beneath.",
+    "drawable": "app_monier_transliteration"
+   },
+   {
+    "app": "Greek Reference",
+    "object": "雙龍耳瓶 dragon-handled vase",
+    "text": "A Tang vase whose shape is often traced back to the Greek amphora.",
+    "drawable": "app_greek_reference"
+   },
+   {
+    "app": "Aksharamukha",
+    "object": "活字 movable type",
+    "text": "Bi Sheng’s clay type: the same text, reset in another script.",
+    "drawable": "app_aksharamukha"
+   },
+   {
+    "app": "Kindle",
+    "object": "囊螢 bag of fireflies",
+    "text": "Che Yin, too poor for lamp oil, read by a bag of fireflies. A book that glows.",
+    "drawable": "app_kindle"
+   },
+   {
+    "app": "FBReader",
+    "object": "開卷 open book",
+    "text": "開卷有益: open a book and you gain something.",
+    "drawable": "app_fbreader"
+   },
+   {
+    "app": "Diptych",
+    "object": "合璧 joined tablets",
+    "text": "合璧, “joined jades”, is the name for a book in two languages. Here two tablets are hinged together, the original facing its translation.",
+    "drawable": "app_diptych"
+   },
+   {
+    "app": "Triveṇī",
+    "object": "三河合流 meeting of three rivers",
+    "text": "The Ganges and Yamunā meet the unseen Sarasvatī, here in red, at Prayāga, where Xuanzang watched the great almsgiving.",
+    "drawable": "app_triveni"
+   }
+  ]
+ },
+ {
+  "name": "清客",
+  "contents": "AI companions",
+  "drawable": "cat_qingke",
+  "icons": [
+   {
+    "app": "Claude",
+    "object": "菊 chrysanthemum",
+    "text": "採菊東籬下 (陶淵明). Its petals echo the Claude burst.",
+    "drawable": "app_claude"
+   },
+   {
+    "app": "Gemini",
+    "object": "雙星 twin stars",
+    "text": "The Herd Boy and Weaving Maid, a star on each side of the River of Heaven.",
+    "drawable": "app_gemini"
+   },
+   {
+    "app": "Antigravity",
+    "object": "紙鳶 kite",
+    "text": "A paper kite, defying gravity on a string.",
+    "drawable": "app_antigravity"
+   }
+  ]
+ }
+]

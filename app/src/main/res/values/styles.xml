@@ -1,0 +1,9 @@
+<resources>
+    <style name="Page" parent="@android:style/Theme.DeviceDefault.DayNight">
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@color/ground</item>
+        <item name="android:textColorPrimary">@color/ink</item>
+        <item name="android:colorAccent">@color/cinnabar</item>
+    </style>
+</resources>
