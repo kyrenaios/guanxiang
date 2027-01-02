@@ -1,6 +1,5 @@
 <resources>
     <string name="app_name">觀象</string>
     <string name="intro">Every icon is an object from classical China. 設卦觀象: the sages set out figures and read the images.</string>
-    <string name="apply">Use in Nova Launcher</string>
-    <string name="no_nova">Nova Launcher is not installed</string>
+    <string name="launcher">The official way to use these icons is with the launcher 時憲書, which finds them by itself. Get it at <a href="https://github.com/kyrenaios/shixian">github.com/kyrenaios/shixian</a>.</string>
 </resources>

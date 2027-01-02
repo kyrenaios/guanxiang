@@ -4,6 +4,7 @@ import android.app.Activity
 import android.content.ActivityNotFoundException
 import android.content.Intent
 import android.graphics.Typeface
+import android.net.Uri
 import android.os.Bundle
 import android.view.Gravity
 import android.view.View
@@ -11,15 +12,13 @@ import android.view.ViewGroup
 import android.view.WindowInsets
 import android.view.WindowInsetsController
 import android.widget.BaseAdapter
-import android.widget.Button
 import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.ListView
 import android.widget.TextView
-import android.widget.Toast
 import org.json.JSONArray
 
-private const val NOVA = "com.teslacoilsw.launcher"
+private const val LAUNCHER = "https://github.com/kyrenaios/shixian"
 
 /** One line of the list: a category heading, or an app's icon with what it shows. */
 private class Row(val drawable: Int, val title: String, val detail: String, val text: String?)
@@ -66,24 +65,18 @@ class HelpActivity : Activity() {
         setPadding(dp(20), dp(24), dp(20), dp(8))
         addView(text(32f).apply { setText(R.string.app_name) })
         addView(text(16f).apply { setText(R.string.intro); setPadding(0, dp(8), 0, dp(16)) })
-        addView(Button(context).apply {
-            setText(R.string.apply)
-            isAllCaps = false
-            backgroundTintList = getColorStateList(R.color.cinnabar)
-            setTextColor(getColor(R.color.ground))
-            setOnClickListener { applyInNova() }
+        addView(text(16f).apply {
+            setText(R.string.launcher)
+            setLinkTextColor(getColor(R.color.cinnabar))
+            // The whole line is the link: LinkMovementMethod would scroll the list at the first tap
+            setOnClickListener {
+                try {
+                    startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(LAUNCHER)))
+                } catch (_: ActivityNotFoundException) {
+                    // No browser; the address is there to read
+                }
+            }
         })
-    }
-
-    private fun applyInNova() {
-        val intent = Intent("$NOVA.APPLY_ICON_THEME").setPackage(NOVA)
-            .putExtra("$NOVA.extra.ICON_THEME_TYPE", "GO")
-            .putExtra("$NOVA.extra.ICON_THEME_PACKAGE", packageName)
-        try {
-            startActivity(intent)
-        } catch (_: ActivityNotFoundException) {
-            Toast.makeText(this, R.string.no_nova, Toast.LENGTH_LONG).show()
-        }
     }
 
     private fun text(size: Float) = TextView(this).apply { textSize = size; setTextColor(getColor(R.color.ink)) }

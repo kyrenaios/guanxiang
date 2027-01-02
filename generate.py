@@ -30,7 +30,18 @@ PACKAGE = 'io.kyrenaios.shixian.icons'
 # Left out on purpose: replaced by this pack, and no longer used
 SKIP = ('com.natewren.lines/', 'maigosoft.mcpdict/')
 LATIN = {'小紅書': 'xiaohongshu', '知乎': 'zhihu', '淘寶': 'taobao', '漢字音典': 'hanzi_yindian', '書法字典': 'shufa_zidian',
-         '時憲書': 'shixianshu', '時憲書 (spare)': 'shixianshu_spare', '觀象': 'guanxiang'}
+         '時憲書': 'shixianshu', '時憲書 (spare)': 'shixianshu_spare', '觀象': 'guanxiang',
+         '工商銀行': 'icbc', '建設銀行': 'ccb', '農業銀行': 'abc', '中國銀行': 'boc', '招商銀行': 'cmb',
+         '支付寶': 'alipay', '雲閃付': 'unionpay', '數字人民幣': 'ecny', '個人所得稅': 'geren_suodeshui', '中國移動': 'china_mobile',
+         '中國聯通': 'china_unicom', '中國電信': 'china_telecom', '中國廣電': 'china_broadnet', '鐵路12306': 'railway_12306', '滴滴': 'didi',
+         '高德地圖': 'amap', '百度地圖': 'baidu_maps', '攜程': 'ctrip', '去哪兒': 'qunar', '飛豬': 'fliggy',
+         '哈囉': 'hello', '航旅縱橫': 'umetrip', '上海地鐵': 'shanghai_metro', '釘釘': 'dingtalk', '飛書': 'feishu',
+         '騰訊會議': 'tencent_meeting', '微博': 'weibo', '豆瓣': 'douban', '百度貼吧': 'tieba', '百度': 'baidu',
+         '今日頭條': 'toutiao', '京東': 'jd', '拼多多': 'pinduoduo', '閒魚': 'xianyu', '天貓': 'tmall',
+         '美團': 'meituan', '大眾點評': 'dianping', '餓了麼': 'eleme', '抖音': 'douyin', '快手': 'kuaishou',
+         '嗶哩嗶哩': 'bilibili', '愛奇藝': 'iqiyi', '優酷': 'youku', '騰訊視頻': 'tencent_video', '網易雲音樂': 'netease_music',
+         'QQ音樂': 'qq_music', '喜馬拉雅': 'ximalaya', '百度網盤': 'baidu_netdisk', '掃描全能王': 'camscanner', '美圖秀秀': 'meitu',
+         '剪映': 'jianying', '微信讀書': 'weread', '豆包': 'doubao', '通義千問': 'qwen'}
 CATEGORY_LATIN = dict(zip([c[0] for c in CATEGORIES], ('xiaoxu chisu rixing xingyi jiongjue andu quanbu luoyi '
                       'shichan zhaoying zazu ziju shengse dushu qingke').split()))
 SIZE = 510  # pixels across the traced bitmap; the drawings are 102 units across with their margin

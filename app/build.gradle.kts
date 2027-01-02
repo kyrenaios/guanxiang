@@ -12,8 +12,8 @@ android {
         applicationId = "io.kyrenaios.shixian.icons"
         minSdk = 31
         targetSdk = 35
-        versionCode = 4
-        versionName = "1.0.1"
+        versionCode = 5
+        versionName = "1.1"
     }
     // The release key and its password stay outside the project. Without them, release builds come out unsigned.
     val signing = rootProject.file("../Android/signing/shixian.properties")

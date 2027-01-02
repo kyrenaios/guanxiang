@@ -63,6 +63,30 @@
     "object": "共月 shared moon",
     "text": "千里共嬋娟: a thousand miles apart, under the same moon (蘇軾).",
     "drawable": "app_google_meet"
+   },
+   {
+    "app": "QQ",
+    "object": "青鳥 bluebird messenger",
+    "text": "The birds that carried word for the Queen Mother of the West. This one wears QQ’s red scarf.",
+    "drawable": "app_qq"
+   },
+   {
+    "app": "釘釘",
+    "object": "梆子 watchman’s clapper",
+    "text": "Knocked through the night to call the hours: nobody could say they had not heard.",
+    "drawable": "app_dingtalk"
+   },
+   {
+    "app": "飛書",
+    "object": "箭書 arrow letter",
+    "text": "A letter tied to an arrow and shot over the wall.",
+    "drawable": "app_feishu"
+   },
+   {
+    "app": "騰訊會議",
+    "object": "席 mat",
+    "text": "People sat together on mats, so 主席, the “mat of honour”, became the word for chairman.",
+    "drawable": "app_tencent_meeting"
    }
   ]
  },
@@ -174,6 +198,102 @@
     "object": "指南車 south-pointing chariot",
     "text": "Geared so that the figure on top kept pointing south however the chariot turned.",
     "drawable": "app_android_auto"
+   },
+   {
+    "app": "Amtrak",
+    "object": "軺車 canopied chariot",
+    "text": "The light chariot of Han envoys on long journeys.",
+    "drawable": "app_amtrak"
+   },
+   {
+    "app": "DB Navigator",
+    "object": "銅車馬 bronze chariot",
+    "text": "The First Emperor’s closed bronze carriage, engineered to the last rivet.",
+    "drawable": "app_db_navigator"
+   },
+   {
+    "app": "ÖBB",
+    "object": "輦 imperial carriage",
+    "text": "The emperor’s carriage, drawn by men, not horses.",
+    "drawable": "app_obb"
+   },
+   {
+    "app": "SBB",
+    "object": "棧道 cliff road",
+    "text": "Plank roads pegged into the cliffs on the way to Shu: a railway through the mountains.",
+    "drawable": "app_sbb"
+   },
+   {
+    "app": "SNCF Connect",
+    "object": "函谷雞鳴 cock’s crow",
+    "text": "The gate of Hangu Pass opened at cockcrow, so a follower of Lord Mengchang crowed, every cock answered, and they slipped through by night (史記). The cock is also the emblem of France.",
+    "drawable": "app_sncf_connect"
+   },
+   {
+    "app": "Trainline",
+    "object": "車轄 linchpin",
+    "text": "The small pin that keeps the wheel on its axle.",
+    "drawable": "app_trainline"
+   },
+   {
+    "app": "鐵路12306",
+    "object": "長亭 farewell pavilion",
+    "text": "長亭外，古道邊: where travellers were seen off (李叔同).",
+    "drawable": "app_railway_12306"
+   },
+   {
+    "app": "滴滴",
+    "object": "蹇驢 donkey",
+    "text": "The poet’s ride: an unhurried donkey through wind and snow.",
+    "drawable": "app_didi"
+   },
+   {
+    "app": "高德地圖",
+    "object": "輿圖 silk map",
+    "text": "Maps painted on silk were found in a Han tomb at Mawangdui.",
+    "drawable": "app_amap"
+   },
+   {
+    "app": "百度地圖",
+    "object": "記里鼓車 li-counting drum cart",
+    "text": "The geared cart whose figure struck a drum at every li it rolled.",
+    "drawable": "app_baidu_maps"
+   },
+   {
+    "app": "攜程",
+    "object": "竹杖 bamboo staff",
+    "text": "竹杖芒鞋輕勝馬: staff and straw sandals, lighter going than a horse (蘇軾).",
+    "drawable": "app_ctrip"
+   },
+   {
+    "app": "去哪兒",
+    "object": "歧路 parting of the ways",
+    "text": "Yang Zhu wept at a fork in the road, since it could lead south or north (淮南子). 去哪兒, where to?",
+    "drawable": "app_qunar"
+   },
+   {
+    "app": "飛豬",
+    "object": "玉豬龍 jade pig-dragon",
+    "text": "The curled jade of the Hongshan culture, pig-faced and five thousand years old.",
+    "drawable": "app_fliggy"
+   },
+   {
+    "app": "哈囉",
+    "object": "風火輪 wind-and-fire wheels",
+    "text": "The flaming wheels that Nezha rides.",
+    "drawable": "app_hello"
+   },
+   {
+    "app": "航旅縱橫",
+    "object": "大鵬 great Peng",
+    "text": "It climbs ninety thousand li on the whirlwind (莊子).",
+    "drawable": "app_umetrip"
+   },
+   {
+    "app": "上海地鐵",
+    "object": "大隧 great tunnel",
+    "text": "The Duke of Zheng dug a tunnel to meet his mother again: 大隧之中，其樂也融融 (左傳).",
+    "drawable": "app_shanghai_metro"
    }
   ]
  },
@@ -278,6 +398,24 @@
     "object": "書簏 book hamper",
     "text": "A woven hamper for loose books and papers.",
     "drawable": "app_system_files"
+   },
+   {
+    "app": "WPS Office",
+    "object": "毛筆 writing brush",
+    "text": "One brush for every kind of document.",
+    "drawable": "app_wps_office"
+   },
+   {
+    "app": "百度網盤",
+    "object": "石室 stone archive",
+    "text": "The stone room where the Han kept its records.",
+    "drawable": "app_baidu_netdisk"
+   },
+   {
+    "app": "掃描全能王",
+    "object": "拓片 ink rubbing",
+    "text": "Paper pressed on the stone and dabbed with ink: the first way to scan a page.",
+    "drawable": "app_camscanner"
    }
   ]
  },
@@ -297,6 +435,138 @@
     "object": "腰牌 waist pass",
     "text": "The pass officials wore at the belt and showed at the palace gate.",
     "drawable": "app_google_wallet"
+   },
+   {
+    "app": "American Express",
+    "object": "過所 travel permit",
+    "text": "The sealed paper a Tang traveller showed at every pass.",
+    "drawable": "app_american_express"
+   },
+   {
+    "app": "Bank of America",
+    "object": "布幣 spade coin",
+    "text": "Bronze money cast in the shape of a farmer’s spade.",
+    "drawable": "app_bank_of_america"
+   },
+   {
+    "app": "Capital One",
+    "object": "郢爰 stamped gold",
+    "text": "The gold plates of Chu, stamped in squares and cut up to pay with: the earliest known gold money of China.",
+    "drawable": "app_capital_one"
+   },
+   {
+    "app": "Chase",
+    "object": "刀幣 knife coin",
+    "text": "The knife-shaped bronze money of the state of Qi.",
+    "drawable": "app_chase"
+   },
+   {
+    "app": "Citi",
+    "object": "方孔錢 square-holed coin",
+    "text": "The round coin with a square hole; the red arc above recalls Citi’s own.",
+    "drawable": "app_citi"
+   },
+   {
+    "app": "E*TRADE",
+    "object": "算籌 counting rods",
+    "text": "運籌帷幄: plans and sums laid out in rods, long before the abacus.",
+    "drawable": "app_e_trade"
+   },
+   {
+    "app": "Fidelity",
+    "object": "搖錢樹 money tree",
+    "text": "The bronze coin tree of Han tombs: savings that grow.",
+    "drawable": "app_fidelity"
+   },
+   {
+    "app": "PNC",
+    "object": "貝幣 cowrie",
+    "text": "Shells were the first money, which is why 財, 貨 and 買 are written with 貝.",
+    "drawable": "app_pnc"
+   },
+   {
+    "app": "Robinhood",
+    "object": "弓 bow",
+    "text": "The archer’s bow, arrow on the string.",
+    "drawable": "app_robinhood"
+   },
+   {
+    "app": "Schwab",
+    "object": "秤 steelyard",
+    "text": "One beam, one sliding weight: value, fairly measured.",
+    "drawable": "app_schwab"
+   },
+   {
+    "app": "U.S. Bank",
+    "object": "撲滿 money jar",
+    "text": "A clay jar with a slot and no other opening. Once full, it was broken.",
+    "drawable": "app_u_s_bank"
+   },
+   {
+    "app": "Vanguard",
+    "object": "樓船 tower ship",
+    "text": "The many-decked flagship of the Han navy, as Vanguard was Nelson’s.",
+    "drawable": "app_vanguard"
+   },
+   {
+    "app": "Wells Fargo",
+    "object": "驛車 mail coach",
+    "text": "The coach of the relay roads, for a bank that still has a stagecoach as its emblem.",
+    "drawable": "app_wells_fargo"
+   },
+   {
+    "app": "工商銀行",
+    "object": "斧斤 axe",
+    "text": "The carpenter’s axe: 工, the craftsman’s trade.",
+    "drawable": "app_icbc"
+   },
+   {
+    "app": "建設銀行",
+    "object": "斗拱 roof bracket",
+    "text": "Interlocking blocks and arms that carry a great roof without a nail.",
+    "drawable": "app_ccb"
+   },
+   {
+    "app": "農業銀行",
+    "object": "嘉禾 ear of grain",
+    "text": "The ear of fine grain that foretold a good harvest.",
+    "drawable": "app_abc"
+   },
+   {
+    "app": "中國銀行",
+    "object": "鼎 bronze cauldron",
+    "text": "The nine cauldrons stood for the realm itself.",
+    "drawable": "app_boc"
+   },
+   {
+    "app": "招商銀行",
+    "object": "葵花 sunflower",
+    "text": "The flower that turns to the sun, which the bank took as its own.",
+    "drawable": "app_cmb"
+   },
+   {
+    "app": "支付寶",
+    "object": "交子 first paper money",
+    "text": "Merchants of Song Sichuan, tired of iron coins, printed the world’s first paper money.",
+    "drawable": "app_alipay"
+   },
+   {
+    "app": "雲閃付",
+    "object": "錢貫 string of coins",
+    "text": "A thousand coins on a cord made one 貫.",
+    "drawable": "app_unionpay"
+   },
+   {
+    "app": "數字人民幣",
+    "object": "錢範 coin mould",
+    "text": "Bronze ran down the channel and filled every coin at once.",
+    "drawable": "app_ecny"
+   },
+   {
+    "app": "個人所得稅",
+    "object": "斛 grain measure",
+    "text": "Taxes were paid in grain, and the measure was fixed by law.",
+    "drawable": "app_geren_suodeshui"
    }
   ]
  },
@@ -352,6 +622,36 @@
     "object": "麈尾 debater’s whisk",
     "text": "Wei–Jin wits held a whisk during 清談, the “pure conversation” debates.",
     "drawable": "app_zhihu"
+   },
+   {
+    "app": "微博",
+    "object": "邸報 court gazette",
+    "text": "The news-sheet copied out at the capital and passed round the provinces.",
+    "drawable": "app_weibo"
+   },
+   {
+    "app": "豆瓣",
+    "object": "豆 stemmed dish",
+    "text": "豆 was a covered dish on a stem long before it meant “bean”.",
+    "drawable": "app_douban"
+   },
+   {
+    "app": "百度貼吧",
+    "object": "題壁 poem on a wall",
+    "text": "Travellers wrote on inn walls, and the next ones answered.",
+    "drawable": "app_tieba"
+   },
+   {
+    "app": "百度",
+    "object": "花燈 festival lantern",
+    "text": "眾裡尋他千百度: “I searched for him a hundred, a thousand times” among the lanterns, the line that gave Baidu its name (辛棄疾).",
+    "drawable": "app_baidu"
+   },
+   {
+    "app": "今日頭條",
+    "object": "榜 public notice",
+    "text": "The board where the yamen pasted whatever everyone had to know.",
+    "drawable": "app_toutiao"
    }
   ]
  },
@@ -383,6 +683,48 @@
     "object": "元寶 ingot",
     "text": "The boat-shaped silver ingot: treasure, as in the name.",
     "drawable": "app_taobao"
+   },
+   {
+    "app": "京東",
+    "object": "黃耳 messenger dog",
+    "text": "Lu Ji’s dog Yellow Ear carried a letter from Luoyang to his home in the south, in a bamboo tube at its neck, and came back with the answer (晉書).",
+    "drawable": "app_jd"
+   },
+   {
+    "app": "拼多多",
+    "object": "百衲衣 patchwork robe",
+    "text": "A robe pieced together from what many people gave.",
+    "drawable": "app_pinduoduo"
+   },
+   {
+    "app": "閒魚",
+    "object": "濠魚 happy fish",
+    "text": "Zhuangzi on the bridge over the Hao: see how at ease the fish are.",
+    "drawable": "app_xianyu"
+   },
+   {
+    "app": "天貓",
+    "object": "貓 cat",
+    "text": "A cat to keep the mice from the granary, and out of the books.",
+    "drawable": "app_tmall"
+   },
+   {
+    "app": "美團",
+    "object": "食盒 food box",
+    "text": "Tiers of dishes, carried hot from the kitchen to the guest.",
+    "drawable": "app_meituan"
+   },
+   {
+    "app": "大眾點評",
+    "object": "箸 chopsticks",
+    "text": "Every dish gets a taste, and then a verdict.",
+    "drawable": "app_dianping"
+   },
+   {
+    "app": "餓了麼",
+    "object": "碗 bowl of rice",
+    "text": "粒粒皆辛苦: every grain is hard-won (李紳).",
+    "drawable": "app_eleme"
    }
   ]
  },
@@ -426,6 +768,18 @@
     "object": "神筆 magic brush",
     "text": "Ma Liang’s brush: whatever it painted became real.",
     "drawable": "app_pixel_studio"
+   },
+   {
+    "app": "美圖秀秀",
+    "object": "妝奩 vanity case",
+    "text": "Mirror above, powders and combs in the drawers below.",
+    "drawable": "app_meitu"
+   },
+   {
+    "app": "剪映",
+    "object": "剪刀 scissors",
+    "text": "二月春風似剪刀: the spring wind is like a pair of scissors (賀知章).",
+    "drawable": "app_jianying"
    }
   ]
  },
@@ -487,6 +841,60 @@
     "object": "渾沌 Hundun",
     "text": "Zhuangzi’s faceless Chaos, whose friends drilled him a new opening each day.",
     "drawable": "app_aicore"
+   },
+   {
+    "app": "AT&T",
+    "object": "木鐸 herald’s bell",
+    "text": "The wooden-tongued bell rung before a proclamation. A bell, for the heir of the Bell company.",
+    "drawable": "app_at_t"
+   },
+   {
+    "app": "Google Fi",
+    "object": "烽火臺 beacon tower",
+    "text": "Signal fires, relayed from tower to tower.",
+    "drawable": "app_google_fi"
+   },
+   {
+    "app": "T-Mobile",
+    "object": "號角 horn",
+    "text": "The ox horn sounded between camps.",
+    "drawable": "app_t_mobile"
+   },
+   {
+    "app": "Verizon",
+    "object": "旌旗 signal flag",
+    "text": "Orders on the field were given by flag, as far as the eye could see.",
+    "drawable": "app_verizon"
+   },
+   {
+    "app": "Visible",
+    "object": "孔明燈 sky lantern",
+    "text": "A paper lantern sent up as a signal, said to be Zhuge Liang’s idea. Visible from afar.",
+    "drawable": "app_visible"
+   },
+   {
+    "app": "中國移動",
+    "object": "飛奴 carrier pigeon",
+    "text": "As a young man, the Tang minister Zhang Jiuling sent his letters by pigeon and called the birds his “flying servants”.",
+    "drawable": "app_china_mobile"
+   },
+   {
+    "app": "中國聯通",
+    "object": "盤長結 endless knot",
+    "text": "The knot without beginning or end, which is also the company’s emblem.",
+    "drawable": "app_china_unicom"
+   },
+   {
+    "app": "中國電信",
+    "object": "雷紋 thunder pattern",
+    "text": "The square spirals on Shang bronzes, read as thunder. 電 is lightning.",
+    "drawable": "app_china_telecom"
+   },
+   {
+    "app": "中國廣電",
+    "object": "塔 pagoda",
+    "text": "The tallest thing for miles around, like a broadcasting tower.",
+    "drawable": "app_china_broadnet"
    }
   ]
  },
@@ -663,6 +1071,60 @@
     "object": "竹笛 bamboo flute",
     "text": "A pipe, in bamboo.",
     "drawable": "app_pipepipe"
+   },
+   {
+    "app": "QQ音樂",
+    "object": "編磬 chime stone",
+    "text": "Bent slabs of stone, hung up and struck. Confucius played them in Wei.",
+    "drawable": "app_qq_music"
+   },
+   {
+    "app": "抖音",
+    "object": "撥浪鼓 rattle drum",
+    "text": "Twist the handle and it beats itself. The pedlar’s call, and a child’s toy.",
+    "drawable": "app_douyin"
+   },
+   {
+    "app": "快手",
+    "object": "皮影 shadow puppet",
+    "text": "Quick hands behind a lit screen make the figures live.",
+    "drawable": "app_kuaishou"
+   },
+   {
+    "app": "嗶哩嗶哩",
+    "object": "投壺 arrows in a jar",
+    "text": "The banquet game of tossing arrows into a jar. Two stick out like Bilibili’s antennae.",
+    "drawable": "app_bilibili"
+   },
+   {
+    "app": "愛奇藝",
+    "object": "傀儡 string puppet",
+    "text": "A whole drama hanging by threads.",
+    "drawable": "app_iqiyi"
+   },
+   {
+    "app": "優酷",
+    "object": "蹴鞠 kickball",
+    "text": "The stitched leather ball the Song court was mad about.",
+    "drawable": "app_youku"
+   },
+   {
+    "app": "騰訊視頻",
+    "object": "蜃樓 mirage",
+    "text": "A giant clam breathes out towers that are not there.",
+    "drawable": "app_tencent_video"
+   },
+   {
+    "app": "網易雲音樂",
+    "object": "笙 mouth organ",
+    "text": "我有嘉賓，鼓瑟吹笙: good company, zithers and the sheng (詩經).",
+    "drawable": "app_netease_music"
+   },
+   {
+    "app": "喜馬拉雅",
+    "object": "驚堂木 storyteller’s block",
+    "text": "One crack on the table, and the story begins.",
+    "drawable": "app_ximalaya"
    }
   ]
  },
@@ -736,6 +1198,12 @@
     "object": "三河合流 meeting of three rivers",
     "text": "The Ganges and Yamunā meet the unseen Sarasvatī, here in red, at Prayāga, where Xuanzang watched the great almsgiving.",
     "drawable": "app_triveni"
+   },
+   {
+    "app": "微信讀書",
+    "object": "鑿壁偷光 borrowed light",
+    "text": "Kuang Heng, too poor for a lamp, made a hole in the wall and read by his neighbour’s light.",
+    "drawable": "app_weread"
    }
   ]
  },
@@ -761,6 +1229,30 @@
     "object": "紙鳶 kite",
     "text": "A paper kite, defying gravity on a string.",
     "drawable": "app_antigravity"
+   },
+   {
+    "app": "DeepSeek",
+    "object": "鯨 whale",
+    "text": "A whale that dives deep for what it finds.",
+    "drawable": "app_deepseek"
+   },
+   {
+    "app": "Kimi",
+    "object": "玉兔 jade rabbit",
+    "text": "The rabbit who lives on the moon, for an app from Moonshot.",
+    "drawable": "app_kimi"
+   },
+   {
+    "app": "豆包",
+    "object": "書童 page boy",
+    "text": "The boy with two hair knots who grinds the ink and runs the errands.",
+    "drawable": "app_doubao"
+   },
+   {
+    "app": "通義千問",
+    "object": "蓍草 divination stalks",
+    "text": "Fifty yarrow stalks, sorted and counted to answer a question (易).",
+    "drawable": "app_qwen"
    }
   ]
  }

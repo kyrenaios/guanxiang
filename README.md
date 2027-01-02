@@ -10,7 +10,7 @@ Each icon is an object that does what the app does. Messages are a poem on a red
 down the palace moat to a stranger; the e-reader is a bag of fireflies, by which Che Yin read
 when he could not pay for lamp oil. Open 觀象 to see what every icon is, and why.
 
-- 110 app icons to begin with; more will follow
+- 192 app icons, among them many of the apps most used in China; more will follow
 - 15 category icons, one seal character each, for folders and drawers
 - Ink on paper by day, bone on stone by night, if your launcher follows the system theme
 - No permissions, works offline
@@ -18,9 +18,9 @@ when he could not pay for lamp oil. Open 觀象 to see what every icon is, and w
 ## Install
 
 You need Android 12 or later. Get the APK from
-[Releases](https://github.com/kyrenaios/guanxiang/releases) and open it. 時憲書 finds it by
-itself. In Nova Launcher, use the button in 觀象; in others that take icon packs, choose it in
-their settings.
+[Releases](https://github.com/kyrenaios/guanxiang/releases) and open it. The official way to
+use it is with the launcher [時憲書](https://github.com/kyrenaios/shixian), which finds it by
+itself.
 
 An app without an icon keeps its own. To ask for one, open an
 [issue](https://github.com/kyrenaios/guanxiang/issues) with the app's name and its package name.
