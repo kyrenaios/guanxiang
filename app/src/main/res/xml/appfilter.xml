@@ -237,6 +237,7 @@
     <item component="ComponentInfo{de.moekadu.metronome/de.moekadu.metronome.MainActivity}" drawable="app_metronome" />
     <item component="ComponentInfo{io.element.android.x/io.element.android.x.MainActivity}" drawable="app_element" />
     <item component="ComponentInfo{io.kyrenaios.diptych.trial/io.kyrenaios.diptych.trial.MainActivity}" drawable="app_diptych" />
+    <item component="ComponentInfo{io.kyrenaios.diptych/io.kyrenaios.diptych.MainActivity}" drawable="app_diptych" />
     <item component="ComponentInfo{io.kyrenaios.shixian.icons/io.kyrenaios.shixian.icons.HelpActivity}" drawable="app_guanxiang" />
     <item component="ComponentInfo{io.kyrenaios.shixian/io.kyrenaios.shixian.SettingsActivity}" drawable="app_shixianshu" />
     <item component="ComponentInfo{jp.naver.line.android/jp.naver.line.android.activity.SplashActivity}" drawable="app_line" />

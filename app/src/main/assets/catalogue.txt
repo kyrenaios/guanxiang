@@ -104,6 +104,7 @@ com.benlinskey.greekreference/	13
 org.cordova.quasar.aksharamukha/	13
 com.amazon.kindle/	13
 org.geometerplus.zlibrary.ui.android/	13
+io.kyrenaios.diptych/	13
 io.kyrenaios.diptych.trial/	13
 com.anthropic.claude/	14
 com.google.android.apps.bard/	14

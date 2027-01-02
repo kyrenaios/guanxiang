@@ -233,6 +233,7 @@ de.moekadu.metronome/.MainActivity
 InfinityLoop1309.NewPipeEnhanced/org.schabi.newpipe.MainActivity
 io.element.android.x/.MainActivity
 io.kyrenaios.diptych.trial/.MainActivity
+io.kyrenaios.diptych/.MainActivity
 jp.naver.line.android/.activity.SplashActivity
 jp.naver.line.android/.basic_1
 jp.naver.line.android/.collaboration_attack_on_titan_1
